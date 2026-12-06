@@ -1,0 +1,374 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #A51C30;
+    --yellow: #D6A719;
+    --cream: #F3F1ED;
+    --white: #FFFFFF;
+    --dark: #252525;
+    --grey: #777777;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E8E6E2;
+    color: var(--dark);
+}
+
+.app {
+    max-width: 430px;
+    min-height: 100vh;
+    margin: auto;
+    background-color: var(--cream);
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+header h2 {
+    font-size: 19px;
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+    flex: 1;
+}
+
+h2 {
+    font-size: 23px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+small {
+    color: var(--grey);
+    font-size: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--red);
+}
+
+a:hover {
+    color: #751020;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #E2E2E2;
+    border-radius: 8px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--yellow);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button, .button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 10px;
+    border: 1px solid var(--red);
+    border-radius: 8px;
+    background-color: var(--red);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.2s;
+}
+
+button:hover, .button:hover {
+    background-color: #801525;
+    color: white;
+}
+
+.outline {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid var(--red);
+    border-radius: 8px;
+    background-color: white;
+    color: var(--red);
+    text-align: center;
+    font-size: 14px;
+}
+
+.outline:hover {
+    background-color: var(--red);
+    color: white;
+}
+
+.auth {
+    padding-top: 100px;
+}
+
+.auth p {
+    color: var(--grey);
+}
+
+.right {
+    text-align: right;
+}
+
+.center {
+    text-align: center;
+}
+
+.banner {
+    display: block;
+    background-color: var(--red);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 0 20px;
+}
+
+.banner:hover {
+    background-color: #801525;
+    color: white;
+}
+
+.banner small {
+    display: block;
+    color: white;
+    margin-top: 8px;
+}
+
+.chips {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.chips button, .chips a {
+    flex: 1;
+    width: auto;
+    background-color: white;
+    color: var(--dark);
+    border: 1px solid #E4E4E4;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+.chips button:hover, .chips a:hover,
+.chips .selected {
+    background-color: var(--yellow);
+    color: var(--dark);
+}
+
+.chips input, .chips select {
+    flex: 1;
+    min-width: 100px;
+}
+
+.item-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 12px;
+    transition: 0.2s;
+}
+
+.item-card:hover {
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.item-image {
+    width: 55px;
+    height: 65px;
+    background-color: #EFE3BC;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.details {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.details b {
+    font-size: 13px;
+    color: var(--dark);
+}
+
+.details small {
+    display: block;
+    margin-top: 5px;
+}
+
+.price {
+    color: var(--red);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.item-card button {
+    width: auto;
+    padding: 7px;
+    margin: 0;
+    font-size: 12px;
+}
+
+.panel, .offer {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.upload {
+    display: block;
+    padding: 30px 15px;
+    border: 2px dashed var(--yellow);
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.upload input {
+    margin-top: 15px;
+}
+
+#preview {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#preview img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bubble {
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    max-width: 85%;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.mine {
+    background-color: var(--red);
+    color: white;
+    margin-left: auto;
+}
+
+#stars {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+#stars button {
+    background: transparent;
+    border: none;
+    color: #CCCCCC;
+    font-size: 30px;
+    padding: 5px;
+}
+
+#stars button.on {
+    color: var(--yellow);
+}
+
+#status {
+    color: var(--red);
+    font-size: 13px;
+}
+
+nav {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    justify-content: space-around;
+    background-color: white;
+    border-top: 1px solid #DDDDDD;
+    padding: 12px 5px;
+}
+
+nav a {
+    text-align: center;
+    color: var(--grey);
+    font-size: 21px;
+    flex: 1;
+}
+
+nav small {
+    display: block;
+    font-size: 11px;
+}
+
+nav a:hover, nav a.active {
+    color: var(--red);
+    border-top: 2px solid var(--yellow);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media screen and (max-width: 480px) {
+    .app {
+        width: 100%;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .auth {
+        padding-top: 60px;
+    }
+}
