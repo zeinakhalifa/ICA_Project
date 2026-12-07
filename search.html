@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Swap - Search</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="search">
+<div class="app">
+
+    <header>
+        <a href="index.html">←</a>
+        <h2>Search</h2>
+    </header>
+
+    <main>
+
+        <input id="query" type="search" placeholder="Search items">
+
+        <h3>Filters</h3>
+
+        <div class="chips">
+
+            <select id="category">
+                <option value="">Category</option>
+                <option>Textbooks</option>
+                <option>Electronics</option>
+                <option>Dorm</option>
+            </select>
+
+            <input id="maxPrice" type="number"
+                min="0" placeholder="Max price">
+
+        </div>
+
+        <div class="chips">
+
+            <select id="condition">
+                <option value="">Condition</option>
+                <option>Like new</option>
+                <option>Good</option>
+            </select>
+
+            <select id="sort">
+                <option value="new">Newest</option>
+                <option value="low">Lowest price</option>
+                <option value="high">Highest price</option>
+            </select>
+
+        </div>
+
+        <button class="outline" id="clear">Clear filters</button>
+
+        <div id="items"></div>
+
+        <p id="status"></p>
+
+    </main>
+
+    <nav>
+        <a href="index.html">⌂<small>Home</small></a>
+        <a href="saved.html">♡<small>Saved</small></a>
+        <a href="listing.html">＋<small>Post</small></a>
+        <a href="chat.html">☏<small>Chat</small></a>
+        <a href="profile.html">♙<small>Profile</small></a>
+    </nav>
+
+</div>
+</body>
+</html>
