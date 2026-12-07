@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Swap - Rating</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="rating">
+<div class="app">
+
+    <header>
+        <a href="chat.html">←</a>
+        <h2>Rate your deal</h2>
+    </header>
+
+    <main>
+
+        <div id="deal"></div>
+
+        <p>Your role in this deal</p>
+
+        <div class="chips toggle">
+            <button class="selected">Buyer</button>
+            <button>Seller</button>
+        </div>
+
+        <p>Overall experience</p>
+
+        <div id="stars">
+            <button data-star="1">★</button>
+            <button data-star="2">★</button>
+            <button data-star="3">★</button>
+            <button data-star="4">★</button>
+            <button data-star="5">★</button>
+        </div>
+
+        <p>Quick badges</p>
+
+        <div class="chips badges">
+            <button>Item as described</button>
+            <button>Fast communication</button>
+        </div>
+
+        <form id="ratingForm">
+
+            <textarea name="feedback" maxlength="200"
+                placeholder="What went well, and what could be improved?"></textarea>
+
+            <small>Optional, maximum 200 characters</small>
+
+            <br><br>
+
+            <button type="submit">Submit rating</button>
+
+        </form>
+
+        <p id="status"></p>
+
+    </main>
+
+    <nav>
+        <a href="index.html">⌂<small>Home</small></a>
+        <a href="saved.html">♡<small>Saved</small></a>
+        <a href="listing.html">＋<small>Post</small></a>
+        <a href="chat.html">☏<small>Chat</small></a>
+        <a href="profile.html">♙<small>Profile</small></a>
+    </nav>
+
+</div>
+</body>
+</html>
