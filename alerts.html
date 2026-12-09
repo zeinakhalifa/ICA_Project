@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Swap - Price Alerts</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="alerts">
+<div class="app">
+
+    <header>
+        <a href="index.html">←</a>
+        <h2>Price Alerts</h2>
+    </header>
+
+    <main>
+
+        <div class="chips">
+
+            <button id="myAlerts" class="selected">
+                My Alerts
+            </button>
+
+            <button id="createAlert">
+                Create Alert
+            </button>
+
+        </div>
+
+        <div id="alertList"></div>
+
+        <form id="alertForm" hidden>
+
+            <input type="text" name="title"
+                placeholder="Item name" required>
+
+            <input type="number" name="price"
+                placeholder="Target price (EGP)" min="1" required>
+
+            <button type="submit">Save alert</button>
+
+        </form>
+
+        <p id="status"></p>
+
+    </main>
+
+    <nav>
+        <a href="index.html">⌂<small>Home</small></a>
+        <a href="saved.html">♡<small>Saved</small></a>
+        <a href="listing.html">＋<small>Post</small></a>
+        <a href="chat.html">☏<small>Chat</small></a>
+        <a href="profile.html">♙<small>Profile</small></a>
+    </nav>
+
+</div>
+</body>
+</html>
