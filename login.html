@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Swap - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="login">
+<div class="app">
+
+    <header>
+        <h2>Campus Swap</h2>
+    </header>
+
+    <main>
+        <section class="auth">
+
+            <h2>Welcome back</h2>
+            <p>Log in with your university email</p>
+
+            <form id="loginForm">
+
+                <input type="email" name="email"
+                    placeholder="name@university.edu" required>
+
+                <input type="password" name="password"
+                    placeholder="Password" minlength="8" required>
+
+                <p class="right">
+                    <a href="#" id="forgot">Forgot password?</a>
+                </p>
+
+                <button type="submit">Log In</button>
+
+            </form>
+
+            <p id="status"></p>
+
+            <a class="outline" href="signup.html">
+                New to Campus Swap? Sign Up
+            </a>
+
+            <p class="center">
+                <a href="index.html">Browse as guest</a>
+            </p>
+
+        </section>
+    </main>
+
+</div>
+</body>
+</html>

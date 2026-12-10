@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Swap - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="index">
+<div class="app">
+
+    <header>
+        <h2>Campus Swap</h2>
+        <a href="alerts.html">Alerts</a>
+    </header>
+
+    <main>
+        <form action="search.html">
+            <input type="search" name="q" placeholder="Search items">
+        </form>
+
+        <a class="banner" href="swap.html">
+            <b>Swap without spending</b>
+            <small>Offer an item for another student's item</small>
+        </a>
+
+        <h3>Browse categories</h3>
+
+        <div class="chips">
+            <a href="search.html?category=Textbooks">Textbooks</a>
+            <a href="search.html?category=Electronics">Electronics</a>
+            <a href="search.html?category=Dorm">Dorm</a>
+        </div>
+
+        <h3>Recent listings</h3>
+
+        <div id="items"></div>
+
+        <section class="panel">
+            <h3>Live currency converter</h3>
+
+            <input id="amount" type="number" min="0" value="250">
+
+            <button id="convert">Convert EGP to USD</button>
+
+            <p id="rate">Live exchange rates</p>
+
+            <small>Powered by ExchangeRate-API</small>
+        </section>
+
+        <p id="status"></p>
+    </main>
+
+    <nav>
+        <a href="index.html">⌂<small>Home</small></a>
+        <a href="saved.html">♡<small>Saved</small></a>
+        <a href="listing.html">＋<small>Post</small></a>
+        <a href="chat.html">☏<small>Chat</small></a>
+        <a href="profile.html">♙<small>Profile</small></a>
+    </nav>
+
+</div>
+</body>
+</html>
